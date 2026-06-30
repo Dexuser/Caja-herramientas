@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ICONO PLACEHOLDER. Reemplázalo por tu foto:
+  Android Studio -> click derecho en carpeta 'res' -> New -> Image Asset
+  -> Icon Type: Launcher Icons (Adaptive and Legacy)
+  -> Foreground Layer -> Asset Type: Image -> selecciona tu foto.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,78c0,-13.25 10.75,-22 24,-22s24,8.75 24,22v4H30z" />
+</vector>
