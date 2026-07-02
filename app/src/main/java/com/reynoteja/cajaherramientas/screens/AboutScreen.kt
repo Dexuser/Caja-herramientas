@@ -43,11 +43,11 @@ import com.reynoteja.cajaherramientas.common.ToolScaffold
 import com.reynoteja.cajaherramientas.navigation.Screen
 
 // ====== EDITA AQUÍ TUS DATOS ======
-private const val FULL_NAME = "Reyno Teja"
+private const val FULL_NAME = "Luis Angel Ureña Perdomo"
 private const val PROFESSION = "Desarrollador de Software"
-private const val EMAIL = "reynoteja@gmail.com"
-private const val PHONE = "+1 (809) 000-0000"
-private const val GITHUB = "https://github.com/tu-usuario"
+private const val EMAIL = "urenaperdomo@gmail.com"
+private const val PHONE = "+1 (849) 637 5308"
+private const val GITHUB = "https://github.com/Dexuser"
 // ==================================
 
 @Composable
@@ -60,10 +60,8 @@ fun AboutScreen(navController: NavController) {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // FOTO: reemplaza ic_launcher_foreground por tu foto.
-            // Sugerencia: agrega res/drawable/foto_perfil.jpg y cambia el painterResource.
             Image(
-                painter = painterResource(id = R.drawable.ic_launcher_foreground),
+                painter = painterResource(id = R.drawable.foto_perfil),
                 contentDescription = "Foto de perfil",
                 contentScale = ContentScale.Crop,
                 modifier = Modifier

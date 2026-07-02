@@ -1,5 +1,5 @@
 package com.reynoteja.cajaherramientas.screens
-
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -10,7 +10,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AcUnit
 import androidx.compose.material.icons.filled.Air
 import androidx.compose.material.icons.filled.Cloud
-import androidx.compose.material.icons.filled.Foggy
 import androidx.compose.material.icons.filled.Grain
 import androidx.compose.material.icons.filled.Thunderstorm
 import androidx.compose.material.icons.filled.WaterDrop
@@ -52,7 +51,7 @@ private fun describe(code: Int?): WeatherInfo = when (code) {
     0 -> WeatherInfo("Despejado", Icons.Filled.WbSunny)
     1, 2 -> WeatherInfo("Parcialmente nublado", Icons.Filled.WbCloudy)
     3 -> WeatherInfo("Nublado", Icons.Filled.Cloud)
-    45, 48 -> WeatherInfo("Neblina", Icons.Filled.Foggy)
+    45, 48 -> WeatherInfo("Neblina", Icons.Filled.Cloud)
     in 51..57 -> WeatherInfo("Llovizna", Icons.Filled.Grain)
     in 61..67 -> WeatherInfo("Lluvia", Icons.Filled.WaterDrop)
     in 71..77 -> WeatherInfo("Nieve", Icons.Filled.AcUnit)
